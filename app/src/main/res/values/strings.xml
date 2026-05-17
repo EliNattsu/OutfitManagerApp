@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">OutfitManager</string>
+    <string name="pridat_kus">Přidat kus</string>
+    <string name="fotka_obleceni">Fotka oblečení</string>
+    <string name="add_category">+ Kategorie</string>
+    <string name="add_tag">+ Tag</string>
+    <string name="label_category">Kat:</string>
+    <string name="label_tag">Tag:</string>
+    <string name="btn_more">…</string>
+</resources>
